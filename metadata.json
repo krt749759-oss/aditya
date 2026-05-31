@@ -1,0 +1,6 @@
+{
+  "name": "Krishna Dental Patna",
+  "description": "Complete Family Dental Clinic under Dr. Rahul Kumar in Patna, featuring smart appointment bookings, clinic highlights, teeth jewellery showcase, and an interactive AI dental assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

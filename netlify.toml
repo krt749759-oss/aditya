@@ -1,0 +1,15 @@
+[build]
+  command = "npm run build:netlify"
+  publish = "dist"
+
+# Rewrite API calls to our Netlify Serverless Functions
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
+# Handle Single Page Application (SPA) routing fallbacks 
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
